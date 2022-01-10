@@ -4,7 +4,7 @@ This is a chonky clone of [Flickr](https://www.flickr.com/).
 
 **Chonkr** is the place to go to share your photos of preciously plump animals.
 
-## [Feature List (MVP)]
+## [Feature List (MVP)](https://github.com/katsutori/chonkr/wiki/MVP-Feature-List)
 List of features for Chonkr's minimum viable product (MVP).
 
 ## [Database Schema](https://github.com/katsutori/chonkr/wiki/Database-Schema)
