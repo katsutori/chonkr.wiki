@@ -20,25 +20,14 @@ If user is not logged in, the user login and sign up buttons will display on a s
 
   * `GET /`
 
-### `/ (logged in)`
-If the user IS logged in, the user will see a list of all of their tasks, a log-out button(this will terminate the users session and redirect to the homepage), and a navbar containing their lists and contacts. On this page as a logged in user, the user will be able to add, edit, and delete tasks, lists, comments, and contacts without refreshing/reloading the page.
-  * `GET /app`
+### `/`
+If the user IS logged in, the user will see an exploration gallery of photos from all Chonkr users, a logout and an upload button in the header, and navigation options allowing them to toggle between Explore and viewing their own photos. Upon clicking on a single image, the application will render a view speciafically for the click image where the user can view the image's title, description, date taken, and taken by information. If the single photo belongs to the logged in user, the user will also see a delete and edit button, which allows the user to delete the post or to edit the post, respectively.
+
   * `POST /users/logout`
 
-### API Routes on `/app`
-  * `GET /tasks`
-  * `POST /tasks`
-  * `PUT /tasks/:id`
-  * `PATCH /tasks/:id`
-  * `DELETE /tasks/:id`
-  * `POST /lists`
-  * `PUT /lists/:id`
-  * `DELETE /lists/:id`
-  * `GET /tasks/:id/comments`
-  * `POST /comments`
-  * `PUT /comments/:id`
-  * `DELETE /comments/:id`
-  * `GET /contacts`
-  * `POST /contacts`
-  * `DELETE /contacts/:id`
-
+### API Routes on `/`
+  * `GET /photos`
+  * `POST /photos/:id`
+  * `PATCH /photos/:id`
+  * `DELETE /photos/:id`
+  
