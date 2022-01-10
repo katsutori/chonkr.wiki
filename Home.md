@@ -1,6 +1,7 @@
 # Welcome to the Chonkr wiki!
 
 This is a chonky clone of [Flickr](https://www.flickr.com/).
+Access the [Chonkr MVP](https://chonkr.herokuapp.com/).
 
 **Chonkr** is the place to go to share your photos of preciously plump animals.
 
