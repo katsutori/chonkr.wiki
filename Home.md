@@ -1,3 +1,17 @@
 # Welcome to the Chonkr wiki!
 
 This is a chonky clone of [Flickr](https://www.flickr.com/).
+
+**Chonkr** is the place to go to share your photos of preciously plump animals.
+
+## [Feature List (MVP)]
+List of features for Chonkr's minimum viable product (MVP).
+
+## [Database Schema]
+Schema for the PostgresSQL database.
+
+## [API Documentation]
+API routes for backend requests.
+
+## [Frontend Routes]
+Routes to access Chonkr's Single Application Page views.
