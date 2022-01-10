@@ -7,7 +7,7 @@ This is a chonky clone of [Flickr](https://www.flickr.com/).
 ## [Feature List (MVP)]
 List of features for Chonkr's minimum viable product (MVP).
 
-## [Database Schema]
+## [Database Schema](https://github.com/katsutori/chonkr/wiki/Database-Schema)
 Schema for the PostgresSQL database.
 
 ## [API Documentation]
