@@ -13,5 +13,5 @@ Schema for the PostgresSQL database.
 ## [API Documentation](https://github.com/katsutori/chonkr/wiki/API-Documentation)
 API routes for backend requests.
 
-## [Frontend Routes]
+## [Frontend Routes](https://github.com/katsutori/chonkr/wiki/Frontend-Routes)
 Routes to access Chonkr's Single Application Page views.
