@@ -10,7 +10,7 @@ List of features for Chonkr's minimum viable product (MVP).
 ## [Database Schema](https://github.com/katsutori/chonkr/wiki/Database-Schema)
 Schema for the PostgresSQL database.
 
-## [API Documentation]
+## [API Documentation](https://github.com/katsutori/chonkr/wiki/API-Documentation)
 API routes for backend requests.
 
 ## [Frontend Routes]
