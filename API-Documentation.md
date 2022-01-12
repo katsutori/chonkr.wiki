@@ -7,4 +7,10 @@ This web app uses the following API routes to dynamically update views for logge
   * `POST /api/photos`
   * `PATCH /api/photos/:id`
   * `DELETE /api/photos/:id`
+  * `GET /api/photos/:id`
 
+## Photos
+* A logged in user may get and add albums without causing a refresh/redirect.
+  * `GET /api/albums`
+  * `GET /api/albums/:id`
+  * `POST /api/albums`
