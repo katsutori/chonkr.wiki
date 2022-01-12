@@ -12,3 +12,7 @@
 * Users can view their posts, as well as posts of others
 * User can edit their posts
 * User can delete their posts
+
+## 2. Create Album
+* User can create albums that includes the title
+* Users can view photos that they add to their albums
