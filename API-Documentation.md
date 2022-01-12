@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update views for logge
   * `DELETE /api/photos/:id`
   * `GET /api/photos/:id`
 
-## Photos
+## Albums
 * A logged in user may get and add albums without causing a refresh/redirect.
   * `GET /api/albums`
   * `GET /api/albums/:id`
